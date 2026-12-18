@@ -1,0 +1,171 @@
+*,*::before,*::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary: #682C0E;
+    --primary-second: #C24914;
+    --primary-light: #FC8621;
+    --gray: #DAC0A3;
+    --primary-extra-light: #F9E0AE;
+    --gray-light: #EADBC8;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+button{
+ border: none;
+}
+
+h2{
+    font-size: 4rem;
+}
+
+.site-spacer{
+    padding-inline: 8rem;
+}
+
+
+header{
+    background-color: var(--primary-extra-light);
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding-inline-start: 8rem;
+    padding-inline-end: 6rem;
+
+    padding-block-start: 1.5rem;
+    padding-block-end: 1rem;
+    
+    ul{
+        list-style: none;
+        display: flex;
+        gap: 3rem;
+
+        li a{
+            font-size: 1.4rem;
+        }
+
+        button{
+            background-color: var(--primary-second);
+            color: white;
+            padding: .3rem .7rem;
+            border-radius: 8px;
+
+            font-weight: bold;
+            font-size: 1.4rem;
+
+        }
+    }
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.content{
+    h2{
+        margin-bottom: 2.5rem;
+    }
+    p{
+        margin-bottom: 1.5rem;
+        color: #00000075;
+    }
+    button{
+        background-color: var(--primary);
+        color: white;
+        padding: .4rem 1rem;
+        border-radius: 8px;
+
+        font-weight: bold;
+    }
+
+    ul{
+        padding: 0;
+    }
+    li{
+        padding: 0;
+    }
+
+}
+
+.card-middle{
+    display: flex;
+    gap: 5rem;
+
+    .content{
+        margin-top: 2.5rem;
+    }
+
+    ul{
+        padding-left: 2rem;
+
+        
+        li{
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+    }
+
+}
+
+
+.card-last{
+    display: flex;
+    justify-content: space-between;
+
+    h2{
+        font-size: 3rem;
+
+        padding-block: 4rem;
+        padding-inline: 1rem;
+    }
+
+    .img{
+
+        img{
+            width: 100%;
+            height: auto;
+        }
+    }
+}
+
+section{
+    margin-bottom: 8rem;
+}
+
+form{
+    background-color: #F9E0AE;
+
+    padding-inline: 3rem;
+    padding-block: 2rem;
+
+    display: flex;
+    justify-content: space-between;
+
+    input{
+        padding-block: 15px;
+        width: 253px;
+
+        border: none;
+
+        text-align: center;
+        font-weight: bold;
+        font-size: 1.1rem;
+    }
+
+    input[type="button"]{
+        background-color: var(--primary-second);
+        color: white;
+    }
+
+    margin-bottom: 5rem;
+}
